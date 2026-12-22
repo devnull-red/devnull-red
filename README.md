@@ -1,23 +1,36 @@
-01 // whoami
-
-usuario: devnull-red
-formacion: Ingeniería en Ciberseguridad (UVEG - en curso)
-certificacion: Introducción a la Ciberseguridad (Cisco Networking Academy)
-experiencia: Atención especializada y soporte PyME BBVA bajo controles de seguridad
-enfoque: Pentesting · Análisis de vulnerabilidades · Linux · Desarrollo Web Frontend
-opsec: "Por privacidad, no expongo datos personales ni correo público. CV bajo solicitud por LinkedIn."
+┌──(devnull㉿uveg)-[~/perfil]
+└─$ cat about.txt
+  Carrera : Ingeniería en Ciberseguridad
+  Escuela : Universidad Virtual del Estado de Guanajuato (UVEG)
+  Estado  : En formación · Enfoque práctico y sin rodeos
 
 
-02 // Stack & Herramientas
+Conocimientos básicos
 
-Ciberseguridad & Pentesting: Nmap, Gobuster, Burp Suite, enumeración de servicios, prevención de fraudes y buenas prácticas de OpSec.
+Área
 
-Sistemas & Soporte TI: Administración básica en Kali Linux, entornos virtuales (VirtualBox / VMware), redes TCP/IP y soporte remoto Nivel 1.
+Tecnologías / Temas
 
-Desarrollo Web: HTML5 semántico, CSS3 responsivo, JavaScript (ES6+), Canvas API y bases de datos relacionales (MySQL).
+Nivel
 
-03 // Proyectos Destacados
+Web
 
-devnull-red.github.io: Portafolio profesional dark/glassmorphism con decodificación global (cirílico + 0/1), herramientas criptográficas locales en navegador y emulador de terminal Linux.
+HTML5
 
-04 // Estadísticas de GitHub
+Básico
+
+Sistemas / Bajo nivel
+
+C++, Pwn
+
+Básico
+
+Bases de datos
+
+MySQL, phpMyAdmin
+
+Básico
+
+Enlaces
+
+Sitio web: devnull-red.github.io
