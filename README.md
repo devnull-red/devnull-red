@@ -1,36 +1,55 @@
-┌──(devnull㉿uveg)-[~/perfil]
-└─$ cat about.txt
-  Carrera : Ingeniería en Ciberseguridad
-  Escuela : Universidad Virtual del Estado de Guanajuato (UVEG)
-  Estado  : En formación · Enfoque práctico y sin rodeos
+# acme-cli
 
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![Built with Go](https://img.shields.io/badge/built%20with-Go-informational.svg)
 
-Conocimientos básicos
+Una herramienta de línea de comandos que valida los archivos de configuración de infraestructura antes de que lleguen a CI.
 
-Área
+## Table of contents
 
-Tecnologías / Temas
+- [Features](#features)
+- [Prerequisites](#prerequisites)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Running the tests](#running-the-tests)
+- [Contributing](#contributing)
+- [License](#license)
 
-Nivel
+## Features
 
-Web
+- Valida la configuración en YAML y JSON
+- Funciona sin conexión ni llamadas de red
+- Se distribuye como un único binario estático
 
-HTML5
+## Prerequisites
 
-Básico
+- Go 1.21 or later
 
-Sistemas / Bajo nivel
+## Installation
 
-C++, Pwn
+```bash
+git clone https://github.com/acme/acme-cli.git
+cd acme-cli
+go build ./...
+```
 
-Básico
+## Usage
 
-Bases de datos
+Run the command:
 
-MySQL, phpMyAdmin
+```bash
+acme-cli check ./deploy/config.yml
+```
 
-Básico
+## Running the tests
 
-Enlaces
+```bash
+go test ./...
+```
 
-Sitio web: devnull-red.github.io
+## Contributing
+
+Pull requests are welcome. Open an issue first for anything larger than a small fix, so we can agree on the approach. Run the tests before you push.
+
+## License
+
+Released under the MIT license. See the `LICENSE` file for details.
