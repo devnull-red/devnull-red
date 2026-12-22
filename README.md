@@ -56,7 +56,6 @@
 <br/>
 </div>
 
-- [port-scanner-py](https://github.com/devnull-red/port-scanner-py) — Escáner TCP concurrente en Python (librería estándar).
 ---
 
 ## `02 //` Viborita (Snake)
