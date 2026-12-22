@@ -1,9 +1,23 @@
-### 🛡️ `devnull-red`
-Estudiante de **Ingeniería en Ciberseguridad (UVEG)** en etapa inicial, con interés en **ciberseguridad ofensiva (pentesting)**, **defensiva**, **análisis forense** y **seguridad web**.
+01 // whoami
 
-- 🎓 **Formación e insignias:** UVEG (en curso) e insignia digital de *Introduction to Cybersecurity* en Cisco Networking Academy (curso introductorio, sin certificado formal).
-- 🧪 **Práctica actual:** Entornos en Kali Linux, reconocimiento básico, notas de laboratorios y utilidades locales en el navegador.
-- 💻 **Bases web y datos:** Nivel básico a intermedio en HTML5 (HTML, CSS, JS), además de bases en MySQL y phpMyAdmin.
-- 🏦 **Base previa:** Atención y soporte en el sector bancario (validación de identidad, detección de señales de fraude y documentación de incidencias bajo presión).
-- 🚀 **Disponibilidad:** Abierto a oportunidades de inicio o prácticas remotas en soporte TI, mesa de ayuda o roles junior.
-- 🌐 **Portafolio:** [devnull-red.github.io](https://devnull-red.github.io) · 💼 **LinkedIn:** [linkedin.com/in/devnull-red](https://www.linkedin.com/in/devnull-red)
+usuario: devnull-red
+formacion: Ingeniería en Ciberseguridad (UVEG - en curso)
+certificacion: Introducción a la Ciberseguridad (Cisco Networking Academy)
+experiencia: Atención especializada y soporte PyME BBVA bajo controles de seguridad
+enfoque: Pentesting · Análisis de vulnerabilidades · Linux · Desarrollo Web Frontend
+opsec: "Por privacidad, no expongo datos personales ni correo público. CV bajo solicitud por LinkedIn."
+
+
+02 // Stack & Herramientas
+
+Ciberseguridad & Pentesting: Nmap, Gobuster, Burp Suite, enumeración de servicios, prevención de fraudes y buenas prácticas de OpSec.
+
+Sistemas & Soporte TI: Administración básica en Kali Linux, entornos virtuales (VirtualBox / VMware), redes TCP/IP y soporte remoto Nivel 1.
+
+Desarrollo Web: HTML5 semántico, CSS3 responsivo, JavaScript (ES6+), Canvas API y bases de datos relacionales (MySQL).
+
+03 // Proyectos Destacados
+
+devnull-red.github.io: Portafolio profesional dark/glassmorphism con decodificación global (cirílico + 0/1), herramientas criptográficas locales en navegador y emulador de terminal Linux.
+
+04 // Estadísticas de GitHub
