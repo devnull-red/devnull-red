@@ -54,9 +54,6 @@
 </a>
 
 <br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devnull-red&bg_color=050507&color=f3f4f6&line=ff2442&point=ffffff&area=true&area_color=ff2442&hide_border=false&border_color=ff244255" width="95%" alt="Activity Graph"/>
-
 </div>
 
 ---
